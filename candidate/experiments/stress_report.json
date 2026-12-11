@@ -1,0 +1,54 @@
+{
+  "seeds": 30,
+  "scenarios": {
+    "baseline": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "custom_double_barrier": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "obstacle_barrier": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "obstacle_inner_block": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "obstacle_pillar_shifted": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "soak_test_fault": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    },
+    "efficiency_corridor": {
+      "passed": 30,
+      "total": 30,
+      "collisions": 0,
+      "worstPlacementMm": 0
+    }
+  },
+  "random": {
+    "passed": 60,
+    "total": 60,
+    "collisions": 0,
+    "worstPlacementMm": 0,
+    "failures": []
+  }
+}
